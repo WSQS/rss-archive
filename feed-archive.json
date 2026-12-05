@@ -9955,6 +9955,27 @@
       "description": "Atlassian&#8217;s Molly Sands explains what data from 500+ engineering organizations reveals about AI coding costs, growing review queues, and where teams can put the time they save to better use.",
       "time": "2026-12-04T16:13:23Z",
       "source_id": "engineering-enablement"
+    },
+    {
+      "title": "Quoting Lawrence Lessig",
+      "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "description": "<blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p>\n<p>So why don’t ordinary people get the same privilege? [...]</p>\n<p>Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://twitter.com/lessig/status/2117700723345338412\">Lawrence Lessig</a>, Against AI-shaming</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/lawrence-lessig\">lawrence-lessig</a>, <a href=\"https://simonwillison.net/tags/ai-ethics\">ai-ethics</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a></p>",
+      "time": "2026-12-05T06:14:18Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "description": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p>\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href=\"https://lite.datasette.io/\">Datasette Lite</a> and <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, my <a href=\"https://simonwillison.net/2026/Oct/12/python-3-15/\">post about why Python 3.15 means I can start using Python 3.11</a>, and plenty of other fun tangents.</p>\n<p>I got a plug in for the <a href=\"https://donate.python.org/\">PSF annual fundraiser</a> and the <a href=\"https://us.pycon.org/2027/speaking/guidelines/\">Call for Proposals for PyCon US 2027</a> (deadline is December 19th) at the end as well.\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/psf\">psf</a>, <a href=\"https://simonwillison.net/tags/podcast-appearances\">podcast-appearances</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>",
+      "time": "2026-12-04T23:54:46Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p>\nDatasette Lite at at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and <a href=\"https://pyodide.org/\">Pyodide</a>. Here's a video intro to what that can do and why it's useful.</p>\n<p>Also features data from the <a href=\"https://2019.thesquirrelcensus.com/\">2019 Squirrel Census</a>! Here are those squirrels <a href=\"https://lite.datasette.io/?ref=main&amp;csv=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmain%2Fdata%2F2019%2F2019-10-29%2Fnyc_squirrels.csv&amp;install=datasette-maplibre#/data/nyc_squirrels?_facet=primary_fur_color&amp;_facet=highlight_fur_color&amp;_facet=eating#map=12.5/40.78343/-73.96661\">on a map in Datasette Lite</a>.</p>\n<p>See the <a href=\"https://github.com/simonw/datasette-lite/blob/main/README.md\">Datasette Lite documentation</a> for full coverage of the different options supported by the tool.</p>\n<p><lite-youtube videoid=\"NbAp4H3FQms\" js-api=\"js-api\"\n  title=\"Creating tables and data entry in Datasette (Datasette Advent Day 3)\"\n  playlabel=\"Play: Creating tables and data entry in Datasette (Datasette Advent Day 3)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a></p>",
+      "time": "2026-12-04T23:34:10Z",
+      "source_id": "simon-willison"
     }
   ]
 }
