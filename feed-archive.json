@@ -10240,8 +10240,29 @@
       "title": "🚨🚨 The Data Decathlon - The Greatest Data Competition of All Time 🚨🚨 #ad",
       "link": "https://www.youtube.com/watch?v=JXigRrJYXVw",
       "description": "",
-      "time": "2026-12-11T17:24:08Z",
+      "time": "2026-12-12T11:31:48Z",
       "source_id": "the-primetime"
+    },
+    {
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=f6HoRQdFVXw\">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></strong></p>\nThis video introduces the brand new <a href=\"https://github.com/datasette/datasette-auth-atproto\">datasette-auth-atproto</a> plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.</p>\n<p>Unlike <a href=\"https://github.com/simonw/datasette-auth-github\">datasette-auth-github</a>, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.</p>\n<p>Here's <a href=\"https://docs.datasette.io/en/latest/authentication.html\">full documentation</a> on Datasette's approach to authentication and permissions.</p>\n<p><lite-youtube videoid=\"f6HoRQdFVXw\" js-api=\"js-api\"\n  title=\"Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\"\n  playlabel=\"Play: Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a></p>",
+      "time": "2026-12-12T23:54:53Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "datasette-auth-atproto 0.1",
+      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1\">datasette-auth-atproto 0.1</a></p>\n        <p>A new authentication plugin for Datasette, and the subject of <a href=\"https://github.com/datasette/datasette-auth-atproto\">today's advent video</a>. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.</p>\n<p>The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is <code>simonwillison.net</code>) as the identity to kick off the sign in process.</p>\n<p>My favorite thing about sign in with Bluesky/AT Protocol though is that there's <em>no setup required</em>. If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a></p>",
+      "time": "2026-12-12T23:35:39Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "link": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "description": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+      "time": "2026-12-12T12:21:28Z",
+      "source_id": "sebastian-raschka"
     }
   ]
 }
