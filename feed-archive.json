@@ -10375,6 +10375,41 @@
       "description": "Three recent acquisitions point to where the software industry is headed: running fleets of agents.",
       "time": "2026-12-16T11:11:52Z",
       "source_id": "engineering-enablement"
+    },
+    {
+      "title": "Neon's Performance Fixes Are Insane",
+      "link": "https://www.youtube.com/shorts/jSa7wTzZ1Pg",
+      "description": "",
+      "time": "2026-12-17T03:00:28Z",
+      "source_id": "theo"
+    },
+    {
+      "title": "datasette-enrichments 0.7a0",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0\">datasette-enrichments 0.7a0</a></p>\n        <p>Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.</p>\n<p>This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core.</p>\n<p><img alt=\"A modal dialog that says Enrich data in places - 50 rows selected, OpenCage geocoded, Geocode to latitude/longitude points using OpenCage - a Geocode input field holds {{ address}} and there is an Enrich data button at the bottom.\" src=\"https://static.simonwillison.net/static/2026/enrich-ui.webp\" /></p>\n<p>Enrichments also now integrate with <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. You can ask your agent to help modify a table and, if there's an appropriate enrichment, it will pre-populate the form for you so you can hit \"Enrich data\" to apply the transformation yourself.</p>\n<p>See <a href=\"https://simonwillison.net/2026/Dec/16/datasette-enrichments/\">today's advent calendar video</a> for a demo of enrichments in action.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/enrichments\">enrichments</a></p>",
+      "time": "2026-12-16T22:37:40Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "xkcd 3338: Internet Friends",
+      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "description": "<p><strong><a href=\"https://xkcd.com/3338/\">xkcd 3338: Internet Friends</a></strong></p>\nToday's xkcd is beautiful, and worth spending some time with (it's a long one).\n\n    <p><small></small>Via <a href=\"https://lobste.rs/s/zxir67/internet_friends\">Lobste.rs</a></small></p>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/internet-history\">internet-history</a>, <a href=\"https://simonwillison.net/tags/xkcd\">xkcd</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
+      "time": "2026-12-16T22:17:40Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "California Brown Pelican",
+      "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "description": "<p><img src=\"https://static.inaturalist.org/photos/775173386/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173409/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173444/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173481/large.jpg\" alt=\"California Brown Pelican\"></p><p>California Brown Pelican, in Pillar Point Harbor, CA, US</p><p>It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season.</p>\n<p>International Bird Rescue wrote about this in <a href=\"https://www.birdrescue.org/a-tough-winter-for-seabirds/\">A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds</a>. They have a large number of pelican patients right now, and would <a href=\"https://www.birdrescue.org/donate/\">appreciate your financial support</a>.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/wildlife\">wildlife</a></p>",
+      "time": "2026-12-16T16:35:00Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "🚨🚨 Lets SkyDive - Update from Go?? - Using OpenAIs new Computer Use!! Is it really that good?🚨🚨",
+      "link": "https://www.youtube.com/watch?v=aoTei-siXM4",
+      "description": "",
+      "time": "2026-12-16T22:16:22Z",
+      "source_id": "the-primetime"
     }
   ]
 }
