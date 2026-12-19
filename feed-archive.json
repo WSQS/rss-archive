@@ -10536,6 +10536,13 @@
       "description": "",
       "time": "2026-12-19T01:23:06Z",
       "source_id": "theo"
+    },
+    {
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "link": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "description": "December 2026 LLM Research Roundup",
+      "time": "2026-12-19T12:51:30Z",
+      "source_id": "sebastian-raschka"
     }
   ]
 }
