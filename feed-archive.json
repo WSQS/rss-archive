@@ -10543,6 +10543,20 @@
       "description": "December 2026 LLM Research Roundup",
       "time": "2026-12-19T12:51:30Z",
       "source_id": "sebastian-raschka"
+    },
+    {
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "description": "<p><strong><a href=\"https://datasette.io/videos/day-19-how-datasette-io-works\">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p>\nA behind-the-scenes look at how <a href=\"https://datasette.io/\">datasette.io</a> runs on top of Datasette, how the new <a href=\"https://datasette.io/advent\">Advent calendar</a> works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also <a href=\"https://simonwillison.net/2021/Jul/28/baked-data/\">The Baked Data architectural pattern</a> and the <a href=\"https://github.com/simonw/datasette.io\">simonw/datasette.io</a> repository on GitHub.</p>\n<p><lite-youtube videoid=\"g3VUzwIihqU\" js-api=\"js-api\"\n  title=\"How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\"\n  playlabel=\"Play: How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/baked-data\">baked-data</a></p>",
+      "time": "2026-12-19T23:56:01Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "Quoting Maciej Cegłowski",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "description": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.</p>\n<p>It was hard to argue across this code/text divide without sounding condescending or like a cult member.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\">Maciej Cegłowski</a>, Notes From Atop the AI Summit</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/maciej-ceglowski\">maciej-ceglowski</a>, <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a></p>",
+      "time": "2026-12-19T21:53:24Z",
+      "source_id": "simon-willison"
     }
   ]
 }
