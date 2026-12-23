@@ -10641,6 +10641,41 @@
       "description": "",
       "time": "2026-12-22T16:01:30Z",
       "source_id": "tsoding-daily"
+    },
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "description": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p>\nAlex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasette Advent video</a> he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.</p>\n<p>The video features these plugins, all created by Alex:</p>\n<ul>\n<li><a href=\"https://github.com/datasette/datasette-otel-viewer\">datasette-otel-viewer</a> for debugging traces locally</li>\n<li><a href=\"https://github.com/datasette/datasette-otel-otlp-exporter\">datasette-otel-otlp-exporter</a> for sending them to OTLP endpoints</li>\n<li><a href=\"https://github.com/datasette/datasette-otel-file-exporter\">datasette-otel-file-exporter</a> for exporting traces to JSON or Parquet, locally or in S3</li>\n</ul>\n<p><lite-youtube videoid=\"37mhB09h6E4\" js-api=\"js-api\"\n  title=\"Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\"\n  playlabel=\"Play: Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a>, <a href=\"https://simonwillison.net/tags/opentelemetry\">opentelemetry</a></p>",
+      "time": "2026-12-22T23:58:27Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p>\n        <blockquote>\n<ul>\n<li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li>\n</ul>\n</blockquote>\n<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>",
+      "time": "2026-12-22T23:57:20Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p>\n        <blockquote>\n<ul>\n<li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li>\n</ul>\n</blockquote>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>",
+      "time": "2026-12-22T23:53:09Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p>\n        <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p>\n<p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementation</a>, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/starlette\">starlette</a>, <a href=\"https://simonwillison.net/tags/gzip\">gzip</a>, <a href=\"https://simonwillison.net/tags/asgi\">asgi</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a></p>",
+      "time": "2026-12-22T23:49:26Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "description": "<p><strong>Research:</strong> <a href=\"https://github.com/simonw/research/tree/main/safehttpx-evaluation#readme\">Fetching and streaming user-provided URLs with safehttpx</a></p>\n        <p>Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem.</p>\n<p>You need to consider attacks like <a href=\"https://en.wikipedia.org/wiki/Server-side_request_forgery\">Server-side request forgery</a>, where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 <code>http://169.254.169.254/latest/meta-data/</code> endpoint.</p>\n<p>You need protection against maliciously large responses, or tarpit URLs that tie up your client by trickling back content at a deliberately slow speed.</p>\n<p>You need to watch out for <a href=\"https://en.wikipedia.org/wiki/DNS_rebinding\">DNS rebinding attacks</a>, where you resolve DNS from an attacker's server which then switches the response to something malicious in between your initial check and your final response.</p>\n<p>I went looking for a Python library for this and found <a href=\"https://github.com/gradio-app/safehttpx\">safehttpx</a>, recently reworked on top of <a href=\"https://github.com/pydantic/httpx2\">httpx2</a> by Gradio. Here's a research report where I had Codex + GPT-6.3 Astra evaluate the library for me.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/sandboxing\">sandboxing</a>, <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/httpx\">httpx</a></p>",
+      "time": "2026-12-21T04:55:00Z",
+      "source_id": "simon-willison"
     }
   ]
 }
