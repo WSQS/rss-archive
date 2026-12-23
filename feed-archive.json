@@ -10676,6 +10676,20 @@
       "description": "<p><strong>Research:</strong> <a href=\"https://github.com/simonw/research/tree/main/safehttpx-evaluation#readme\">Fetching and streaming user-provided URLs with safehttpx</a></p>\n        <p>Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem.</p>\n<p>You need to consider attacks like <a href=\"https://en.wikipedia.org/wiki/Server-side_request_forgery\">Server-side request forgery</a>, where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 <code>http://169.254.169.254/latest/meta-data/</code> endpoint.</p>\n<p>You need protection against maliciously large responses, or tarpit URLs that tie up your client by trickling back content at a deliberately slow speed.</p>\n<p>You need to watch out for <a href=\"https://en.wikipedia.org/wiki/DNS_rebinding\">DNS rebinding attacks</a>, where you resolve DNS from an attacker's server which then switches the response to something malicious in between your initial check and your final response.</p>\n<p>I went looking for a Python library for this and found <a href=\"https://github.com/gradio-app/safehttpx\">safehttpx</a>, recently reworked on top of <a href=\"https://github.com/pydantic/httpx2\">httpx2</a> by Gradio. Here's a research report where I had Codex + GPT-6.3 Astra evaluate the library for me.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/sandboxing\">sandboxing</a>, <a href=\"https://simonwillison.net/tags/python\">python</a>, <a href=\"https://simonwillison.net/tags/httpx\">httpx</a></p>",
       "time": "2026-12-21T04:55:00Z",
       "source_id": "simon-willison"
+    },
+    {
+      "title": "Quoting Boris Cherny",
+      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "description": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p>\n<p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our <em>process</em> for iterating and figuring out what to build next.</p></blockquote>\n<p class=\"cite\">&mdash; <a href=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\">Boris Cherny</a>, We are entering the software singularity</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/coding-agents\">coding-agents</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claude</a>, <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/boris-cherny\">boris-cherny</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"https://simonwillison.net/tags/llms\">llms</a>, <a href=\"https://simonwillison.net/tags/ai-assisted-programming\">ai-assisted-programming</a></p>",
+      "time": "2026-12-23T10:29:47Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "Where to draw meaningful boundaries for AI",
+      "link": "https://newsletter.getdx.com/p/where-to-draw-meaningful-boundaries",
+      "description": "Lessons from 1,100 developers about how to turn AI strategy into daily engineering practice.",
+      "time": "2026-12-23T11:04:46Z",
+      "source_id": "engineering-enablement"
     }
   ]
 }
