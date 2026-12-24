@@ -10690,6 +10690,20 @@
       "description": "Lessons from 1,100 developers about how to turn AI strategy into daily engineering practice.",
       "time": "2026-12-23T11:04:46Z",
       "source_id": "engineering-enablement"
+    },
+    {
+      "title": "Anthropic drama, OpenAI joins in, 2x Claude limits, and an update on some T3 Code work 👀",
+      "link": "https://www.youtube.com/watch?v=YYw-xiP1His",
+      "description": "",
+      "time": "2026-12-24T02:11:11Z",
+      "source_id": "theo"
+    },
+    {
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "description": "<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p>\nDatasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p>\n<p>Datasette Edit evolved from <a href=\"https://lite.datasette.io/\">Datasette Lite</a> - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.</p>\n<p>Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a <a href=\"https://agent.datasette.io/\">Datasette Agent</a> backend that runs against your existing <a href=\"https://openrouter.ai/\">OpenRouter</a> account.</p>\n<p><lite-youtube videoid=\"gC27QLuCSAA\" js-api=\"js-api\"\n  title=\"Datasette Edit (Datasette Advent Day 23)\"\n  playlabel=\"Play: Datasette Edit (Datasette Advent Day 23)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/openrouter\">openrouter</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>",
+      "time": "2026-12-23T23:55:15Z",
+      "source_id": "simon-willison"
     }
   ]
 }
