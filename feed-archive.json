@@ -10706,7 +10706,7 @@
       "source_id": "simon-willison"
     },
     {
-      "title": "How I'm Using My 2x Claude Usage Bonus",
+      "title": "If you have a Claude sub, watch this",
       "link": "https://www.youtube.com/watch?v=vndWIXZtD1A",
       "description": "",
       "time": "2026-12-24T16:46:30Z",
@@ -10717,6 +10717,20 @@
       "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
       "description": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p>\n<a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p>\n<p>In today's <a href=\"https://simonwillison.net/series/advent-2026/\">Datasette Advent</a> video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.</p>\n<p><lite-youtube videoid=\"Vv4sgzu250g\" js-api=\"js-api\"\n  title=\"Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\"\n  playlabel=\"Play: Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite\">sqlite</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/alex-garcia\">alex-garcia</a>, <a href=\"https://simonwillison.net/tags/bluesky\">bluesky</a></p>",
       "time": "2026-12-24T22:58:15Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "description": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p>\n<p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves form a brass band: eight play trumpets, French horns, trombones, a sousaphone and a drum, while the ninth, in a top hat, conducts from on top of a wrapped present. Around them are a Christmas tree, string lights, a snowman, a bucket of fish and a parked bicycle, with a Merry Christmas sign along the pier's edge. About a dozen seals watch from the water, and a tag in the corner says &quot;Do not open!&quot; A red sidebar lists nine carols, from Hark! the herald angels sing to Ding dong! merrily on high, above a play button.\" src=\"https://static.simonwillison.net/static/2026/pelican-carols.webp\" /></a></p>\n<p>Don't miss the diva pelican hidden in the gift box at the back of the scene!</p>\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/claude\">claude</a></p>",
+      "time": "2026-12-25T15:45:33Z",
+      "source_id": "simon-willison"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "description": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p>\nMy full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.</p>\n<p>The plugin built in the video is <a href=\"https://github.com/datasette/datasette-sparklines\">datasette-sparklines</a>, which turns JSON arrays of numbers into little inline charts. It's <a href=\"https://pypi.org/project/datasette-sparklines/\">on PyPI</a> and you can try it <a href=\"https://simonwillison.net/u/13n\">in Datasette Lite</a>.</p>\n<p><lite-youtube videoid=\"28nDezBQD38\" js-api=\"js-api\"\n  title=\"How I build and release Datasette plugins (Datasette Advent Day 25)\"\n  playlabel=\"Play: How I build and release Datasette plugins (Datasette Advent Day 25)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+      "time": "2026-12-25T11:31:54Z",
       "source_id": "simon-willison"
     }
   ]
