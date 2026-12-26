@@ -10636,7 +10636,7 @@
       "source_id": "the-primetime"
     },
     {
-      "title": "Environment Variables as Configuration",
+      "title": "Environment Variables as Configuration - Tsoding Stream",
       "link": "https://www.youtube.com/watch?v=-JeQmz9Xsts",
       "description": "",
       "time": "2026-12-22T16:01:30Z",
@@ -10746,6 +10746,20 @@
       "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p>\n        <p>The plugin I built while recording <a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\">this video</a>.</p>\n<p><img alt=\"A table with names of packages and sparklines showing their daily downloads.\" src=\"https://static.simonwillison.net/static/2026/datasette-sparklines.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
       "time": "2026-12-25T08:57:27Z",
       "source_id": "simon-willison"
+    },
+    {
+      "title": "Syncing Song Lyrics - Tsoding Stream",
+      "link": "https://www.youtube.com/watch?v=ZM2YGd1HSwQ",
+      "description": "",
+      "time": "2026-12-26T14:31:56Z",
+      "source_id": "tsoding-daily"
+    },
+    {
+      "title": "You won’t win this Argument",
+      "link": "https://www.youtube.com/watch?v=8WE44kRdvc8",
+      "description": "",
+      "time": "2026-12-26T16:59:54Z",
+      "source_id": "the-primetime"
     }
   ]
 }
