@@ -10858,6 +10858,34 @@
       "description": "What perspectives from product managers, designers, and developers across 47 organizations tell us about where engineering work gets stuck.",
       "time": "2026-12-30T10:57:23Z",
       "source_id": "engineering-enablement"
+    },
+    {
+      "title": "I made a new thing",
+      "link": "https://www.youtube.com/watch?v=5pQO2pXevQs",
+      "description": "",
+      "time": "2026-12-31T15:55:00Z",
+      "source_id": "theo"
+    },
+    {
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "link": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "description": "A (Mostly) Technical Recap of 2026&#8217;s AI Highlights and My Predictions for 2027",
+      "time": "2026-12-31T12:06:14Z",
+      "source_id": "sebastian-raschka"
+    },
+    {
+      "title": "Dario caught spying",
+      "link": "https://www.youtube.com/watch?v=oyUTSZy9RPo",
+      "description": "",
+      "time": "2026-12-31T19:48:27Z",
+      "source_id": "the-primetime"
+    },
+    {
+      "title": "\"I hate Claude\"",
+      "link": "https://www.youtube.com/shorts/5AgTW4zcWuA",
+      "description": "",
+      "time": "2026-12-31T14:05:02Z",
+      "source_id": "the-primetime"
     }
   ]
 }
